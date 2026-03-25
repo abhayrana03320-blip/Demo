@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="usersTableViewCell" rowHeight="82" id="KGk-i7-Jjw" customClass="usersTableViewCell" customModule="QuickChat" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="398" height="82"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="398" height="82"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gis-g0-ogO">
+                        <rect key="frame" x="0.0" y="0.0" width="398" height="82"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="Ik7-KM-mKy">
+                                <rect key="frame" x="0.0" y="19" width="43.333333333333336" height="44"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jwd-Jw-kWZ">
+                                        <rect key="frame" x="0.0" y="0.0" width="43.333333333333336" height="20.333333333333332"/>
+                                        <fontDescription key="fontDescription" name="HelveticaNeue-Medium" family="Helvetica Neue" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Co0-Tm-qz5">
+                                        <rect key="frame" x="0.0" y="28.333333333333339" width="43.333333333333336" height="15.666666666666668"/>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="13"/>
+                                        <color key="textColor" systemColor="systemGrayColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <view alpha="0.40000000000000002" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="OZN-Mx-1f7">
+                                <rect key="frame" x="0.0" y="81" width="398" height="1"/>
+                                <color key="backgroundColor" systemColor="systemGrayColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="xsi-av-U0a"/>
+                                </constraints>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VIf-A6-bXf">
+                                <rect key="frame" x="371.66666666666669" y="35" width="26.333333333333314" height="12"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="10"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Ik7-KM-mKy" firstAttribute="leading" secondItem="gis-g0-ogO" secondAttribute="leading" id="4Qs-AB-ONF"/>
+                            <constraint firstItem="VIf-A6-bXf" firstAttribute="centerY" secondItem="gis-g0-ogO" secondAttribute="centerY" id="4vz-mV-E5f"/>
+                            <constraint firstAttribute="trailing" secondItem="OZN-Mx-1f7" secondAttribute="trailing" id="DaG-es-gKw"/>
+                            <constraint firstItem="OZN-Mx-1f7" firstAttribute="leading" secondItem="gis-g0-ogO" secondAttribute="leading" id="Eja-Oe-AsI"/>
+                            <constraint firstAttribute="bottom" secondItem="OZN-Mx-1f7" secondAttribute="bottom" id="V5p-h6-fIP"/>
+                            <constraint firstAttribute="trailing" secondItem="VIf-A6-bXf" secondAttribute="trailing" id="cU1-WK-TCc"/>
+                            <constraint firstItem="VIf-A6-bXf" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="Ik7-KM-mKy" secondAttribute="trailing" id="hYf-1j-tyl"/>
+                            <constraint firstItem="Ik7-KM-mKy" firstAttribute="centerY" secondItem="gis-g0-ogO" secondAttribute="centerY" id="rmT-lL-dJG"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="gis-g0-ogO" secondAttribute="bottom" id="6P8-bP-Lei"/>
+                    <constraint firstItem="gis-g0-ogO" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="cpZ-lT-1uq"/>
+                    <constraint firstItem="gis-g0-ogO" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="dIg-wt-PvR"/>
+                    <constraint firstAttribute="trailing" secondItem="gis-g0-ogO" secondAttribute="trailing" id="o8K-o3-i5h"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="lblEmail" destination="Co0-Tm-qz5" id="GTp-7Q-pLl"/>
+                <outlet property="lblName" destination="jwd-Jw-kWZ" id="Oqs-lP-QY3"/>
+                <outlet property="lblTime" destination="VIf-A6-bXf" id="Nh0-QG-vWw"/>
+            </connections>
+            <point key="canvasLocation" x="73.282442748091597" y="113.38028169014085"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGrayColor">
+            <color red="0.5568627451" green="0.5568627451" blue="0.57647058819999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
